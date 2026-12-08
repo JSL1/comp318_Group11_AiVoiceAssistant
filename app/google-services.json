@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417017561720",
+    "project_id": "voice-assistant-4b535",
+    "storage_bucket": "voice-assistant-4b535.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417017561720:android:c5c7324cc7edb7f154e38d",
+        "android_client_info": {
+          "package_name": "comp318.group11.aivoiceassistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC09VhyhzXMaNlRArHT4pMT0sS4cO-o2iI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
